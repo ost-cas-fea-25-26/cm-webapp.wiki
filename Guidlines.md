@@ -20,8 +20,12 @@ The wording of each guideline indicates how strong the recommendation is:
 ## 1. **DO** use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 > **Why?** This makes your commit history easy to read and understand for any developer.
+
 > **Why?** With tools like semantic-release or standard-version, you can auto-generate changelogs from commits — no need to manually write release notes.
+
 > **Why?** This keeps your releases aligned with Semantic Versioning
+
+> **Note:** Here is a list of all [types](https://github.com/conventional-changelog/commitlint/tree/master/%40commitlint/config-conventional)
 
 Example:
 ```
