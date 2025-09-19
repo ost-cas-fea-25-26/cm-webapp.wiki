@@ -15,9 +15,9 @@ The wording of each guideline indicates how strong the recommendation is:
 
 > **Why?** explains the reasoning of the guideline.
 
-# Commit Guidlines
+# 1. Commit Guidlines
 
-## 1. **DO** use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
+## 1.1 **DO** use [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 > **Why?** This makes your commit history easy to read and understand for any developer.
 
@@ -33,5 +33,7 @@ feat: add this awesome feature
 fix: fixed this bug
 chore: done this
 ```
+
+## 1.2 **DO** use `feature/<initials>/<branch-name>`
 
 # Coding Guidlines
