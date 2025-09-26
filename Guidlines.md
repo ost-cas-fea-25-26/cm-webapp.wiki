@@ -36,4 +36,16 @@ chore: done this
 
 ## 1.2 **DO** use `feature/<initials>/<branch-name>`
 
+> **Why?** Using initials in the feature name makes it easily visible who created the branch.
+
+## §1.3 **AVOID** direct commits to `master` / `main` or `develop` branches
+
+> **Why?** Using feature branches and pull requests with code reviews instead of committing directly
+> to protected branches helps to ensure minimal code quality and avoid breaking builds.
+
+## §1.4 **DO** develop all changes (features & bugfixes) on feature branches
+
+> **Why?** Using feature branches allows to ensure minimal code quality through code reviews.
+
 # Coding Guidlines
+
